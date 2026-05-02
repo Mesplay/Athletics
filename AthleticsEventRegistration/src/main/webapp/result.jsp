@@ -23,15 +23,16 @@
 
         <div class="card shadow-sm mb-4">
             <div class="card-body">
-                <h2 class="card-title mb-4">Last Registration Saved in Session</h2>
+                <h2 class="card-title mb-4">Current Registration Saved in Session</h2>
 
-                <p><strong>Last Participant Name:</strong> ${sessionScope.lastParticipantName}</p>
-                <p><strong>Last Event Name:</strong> ${sessionScope.lastEventName}</p>
-                <p><strong>Last Age Group:</strong> ${sessionScope.lastAgeGroup}</p>
+                <p><strong>Session Participant Name:</strong> ${sessionScope.lastParticipantName}</p>
+                <p><strong>Session Event Name:</strong> ${sessionScope.lastEventName}</p>
+                <p><strong>Session Age Group:</strong> ${sessionScope.lastAgeGroup}</p>
             </div>
         </div>
 
         <a href="index.jsp" class="btn btn-secondary">Go Back</a>
+        <a href="registrations.jsp" class="btn btn-primary">View Registrations</a>
     </div>
 </body>
 </html>
